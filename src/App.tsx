@@ -1,17 +1,23 @@
 import './App.css'
-import { TextInput } from './components/TextInput/TextInput'
+import { Signin, type SigninForm } from './components/Signin/Signin'
+import { Signup, type SignupForm } from './components/Signup/Signup';
 
 function App() {
+  const handleSignin = (inputs: SigninForm) => {
+    console.log("Данные получены в App и готовы к отправке на сервер:", inputs);
+    alert(`Добро пожаловать, ${inputs.email}!`);
+  };
+
+  const handleSignup = (inputs: SignupForm) => {
+    console.log("Данные получены в App и готовы к отправке на сервер:", inputs);
+    alert(`Добро пожаловать, ${inputs.email}!`);
+  };
 
   return (
-    <>
-      <TextInput 
-        placeholder='Enter your name'
-        label='Name'
-        withAsterisk={true}
-        description='Enter your name'
-      />
-    </>
+    <div className="app">
+      <Signin onSubmit={handleSignin} />
+      <Signup onSubmit={handleSignup} />
+    </div>
   )
 }
 
