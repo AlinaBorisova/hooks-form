@@ -8,14 +8,14 @@ interface TextInputProps extends React.InputHTMLAttributes<HTMLInputElement> {
   error?: string;
 }
 
-export const TextInput = ({ label,
+export const TextInput = ({ 
+  label,
   description,
   withAsterisk,
   icon,
   error,
   ...otherProps }: TextInputProps) => {
-  const inputClasses = `${styles.input} ${icon ? styles.withIcon : ''}`;
-
+  const inputClasses = `${styles.input} ${icon ? styles.withIcon : ''} ${error ? styles.inputError : ''}`;
   return (
     <div className={styles.inputWrapper}>
 

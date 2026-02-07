@@ -54,3 +54,6 @@
 .asterisk {
   color: #ff0000;
 }
+.inputError {
+  border-color: #ff0000;
+}
