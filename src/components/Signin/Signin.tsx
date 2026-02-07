@@ -43,7 +43,7 @@ const sendData = async (_: FormState, formData: FormData): Promise<FormState> =>
 };
 
 export const Signin = ({ onSubmit }: { onSubmit: (inputs: SigninForm) => void }) => {
-  const [state, formAction] = useActionState(sendData, initialState);
+  const [state, formAction, isPending] = useActionState(sendData, initialState);
 
   useEffect(() => {
     if (state && !state.errors && state.email && state.password) {
@@ -61,7 +61,7 @@ export const Signin = ({ onSubmit }: { onSubmit: (inputs: SigninForm) => void })
           name="email"
           type="email"
           withAsterisk={true}
-          error={state?.errors?.email}
+          error={isPending ? undefined : state?.errors?.email}
         />
 
         <TextInput
@@ -70,7 +70,7 @@ export const Signin = ({ onSubmit }: { onSubmit: (inputs: SigninForm) => void })
           name="password"
           type="password"
           withAsterisk={true}
-          error={state?.errors?.password}
+          error={isPending ? undefined : state?.errors?.password}
         />
 
         <FormButton btnName={"Войти"} />
