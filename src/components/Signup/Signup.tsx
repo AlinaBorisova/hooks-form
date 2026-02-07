@@ -101,6 +101,7 @@ export const Signup = ({ onSubmit }: { onSubmit: (state: SignupForm) => void }) 
           placeholder="Ник"
           name="nick"
           type="text"
+          icon="@"
         />
 
         <div className={styles.radioWrapper}>

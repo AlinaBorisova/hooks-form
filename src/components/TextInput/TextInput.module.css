@@ -30,15 +30,16 @@
   }
 }
 .withIcon {
-  padding-left: 35px;
+  padding-left: 25px;
 }
 .iconSlot {
   position: absolute;
-  left: 0;
+  left: 5px;
   top: 0;
   bottom: 0;
   width: 36px;
   display: flex;
+  color: #c3c4c3;
   align-items: center;
 }
 .description {
