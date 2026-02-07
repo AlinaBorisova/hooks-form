@@ -1,10 +1,16 @@
 import './App.css'
+import { TextInput } from './components/TextInput/TextInput'
 
 function App() {
 
   return (
     <>
-      <h1>Vite + React</h1>
+      <TextInput 
+        placeholder='Enter your name'
+        label='Name'
+        withAsterisk={true}
+        description='Enter your name'
+      />
     </>
   )
 }
