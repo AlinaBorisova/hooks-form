@@ -1,0 +1,48 @@
+.form {
+  display: flex;
+  gap: 10px;
+}
+
+.textarea {
+  border: 1px solid rgb(102, 102, 102);
+  border-radius: 20px;
+  height: 64px;
+  width: 100%;
+  outline: none;
+  padding: 20px;
+  resize: none;
+  min-width: 400px;
+}
+
+.button {
+  border: none;
+  padding: 10px 20px;
+  height: 45px;
+  align-self: center;
+  border-radius: 10px;
+  background: #babfff;
+  cursor: pointer;
+}
+
+.comment {
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #3d3d3d;
+  background-color: #f0f0f0;
+}
+
+.error {
+  font-size: 12px;
+  color: #ff4e4e;
+  justify-self: start;
+  margin: 10px;
+}
+
+
+@media (max-width: 768px) {
+  .textarea {
+    min-width: 200px;
+  }
+}
