@@ -5,6 +5,11 @@
   text-align: center;
 }
 
+.app {
+  display: flex;
+  gap: 50px;
+}
+
 .logo {
   height: 6em;
   padding: 1.5em;
