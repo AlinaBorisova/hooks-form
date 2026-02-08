@@ -1,4 +1,5 @@
 import './App.css'
+import { CommentsSection } from './components/CommentsSection/CommentsSection';
 import { Signin, type SigninForm } from './components/Signin/Signin'
 import { Signup, type SignupForm } from './components/Signup/Signup';
 
@@ -15,8 +16,9 @@ function App() {
 
   return (
     <div className="app">
-      <Signin onSubmit={handleSignin} />
-      <Signup onSubmit={handleSignup} />
+      {/* <Signin onSubmit={handleSignin} />
+      <Signup onSubmit={handleSignup} /> */}
+      <CommentsSection />
     </div>
   )
 }
